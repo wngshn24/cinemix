@@ -1,0 +1,6 @@
+{
+  "name": "Cinemix",
+  "description": "A premium 4K streaming and movie rental platform experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

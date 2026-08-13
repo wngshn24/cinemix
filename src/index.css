@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-container-lowest: #0e0e0e;
+  --color-tertiary-container: #00c3fd;
+  --color-tertiary-fixed-dim: #70d2ff;
+  --color-on-background: #e5e2e1;
+  --color-background: #131313;
+  --color-surface: #131313;
+  --color-on-tertiary-container: #004d66;
+  --color-surface-container-low: #1c1b1b;
+  --color-on-primary-fixed-variant: #683d00;
+  --color-surface-container-high: #2a2a2a;
+  --color-on-tertiary-fixed: #001e2b;
+  --color-on-secondary-fixed: #1c1b1b;
+  --color-primary-container: #ff9f1c;
+  --color-surface-container-highest: #353534;
+  --color-on-surface: #e5e2e1;
+  --color-on-error: #690005;
+  --color-secondary-fixed: #e5e2e1;
+  --color-on-primary-container: #683c00;
+  --color-primary-fixed-dim: #ffb86b;
+  --color-surface-bright: #3a3939;
+  --color-on-error-container: #ffdad6;
+  --color-primary: #ffc68b;
+  --color-surface-container: #201f1f;
+  --color-primary-fixed: #ffdcbc;
+  --color-on-tertiary: #003547;
+  --color-tertiary-fixed: #c0e8ff;
+  --color-error: #ffb4ab;
+  --color-on-primary: #492900;
+  --color-inverse-surface: #e5e2e1;
+  --color-on-surface-variant: #dac2ae;
+  --color-secondary-container: #474746;
+  --color-secondary-fixed-dim: #c8c6c5;
+  --color-surface-dim: #131313;
+  --color-on-tertiary-fixed-variant: #004d66;
+  --color-on-primary-fixed: #2c1700;
+  --color-surface-variant: #353534;
+  --color-on-secondary-container: #b7b5b4;
+  --color-outline-variant: #544434;
+  --color-error-container: #93000a;
+  --color-secondary: #c8c6c5;
+  --color-tertiary: #90daff;
+  --color-on-secondary: #313030;
+  --color-inverse-primary: #895100;
+  --color-on-secondary-fixed-variant: #474746;
+  --color-outline: #a28d7a;
+  --color-inverse-on-surface: #313030;
+  --color-surface-tint: #ffb86b;
+
+  --font-headline: 'Montserrat', sans-serif;
+  --font-display: 'Montserrat', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-label: 'DM Sans', sans-serif;
+}
+
+/* Custom Utilities from HTML templates */
+.movie-card:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 20px rgba(255, 159, 28, 0.25);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hero-gradient {
+  background: linear-gradient(to top, #131313 0%, rgba(19, 19, 19, 0) 100%);
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(255, 159, 28, 0.5);
+}
+
+.glass-panel {
+  background: rgba(26, 26, 26, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.bloom-effect {
+  box-shadow: 0 0 20px rgba(255, 159, 28, 0.2);
+}
+.bloom-effect:hover {
+  box-shadow: 0 0 30px rgba(255, 159, 28, 0.4);
+  transform: scale(1.02);
+}
+
+.poster-aspect {
+  aspect-ratio: 2 / 3;
+}
+
